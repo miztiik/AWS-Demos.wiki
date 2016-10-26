@@ -12,5 +12,6 @@
  - [ ] setup-migration-onpremise-db-to-rds-with-mysqldump
  - [ ] setup-mem-cache-rds
  - [ ] setup-connect-multiple-vpcs-ec2-with-ipsec
+ - [ ] setup-onprem-to-ec2-ipsec
 
 Let me know if you want to add something to this list
