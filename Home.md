@@ -13,5 +13,6 @@
  - [ ] setup-mem-cache-rds
  - [ ] setup-connect-multiple-vpcs-ec2-with-ipsec
  - [ ] setup-onprem-to-ec2-ipsec
+ - [ ] setup-redis-session-manager
 
 Let me know if you want to add something to this list
