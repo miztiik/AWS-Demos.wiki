@@ -12,7 +12,15 @@
  - [ ] setup-migration-onpremise-db-to-rds-with-mysqldump
  - [ ] setup-mem-cache-rds
  - [ ] setup-connect-multiple-vpcs-ec2-with-ipsec
- - [ ] setup-onprem-to-ec2-ipsec
+ - [x] setup-onprem-to-ec2-ipsec
  - [ ] setup-redis-session-manager
+ - [ ] Lambda scheduled EC2 Start-Stop-Start
+ - [ ] Lambda backup DB to S3 and push to Vault
+ - [ ] Lambda Vault life-cycle cleanup
+ - [ ] Lambda photo resize
+ - [ ] RDS-Snapshot Backup-Restore manuall
+ - [ ] Route53 hosted Zone & Cloud Front
+ - [ ] Autoscaling Policies
+ - [ ] Elastic Load Balancing and auto-registering EC2
 
 Let me know if you want to add something to this list
