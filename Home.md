@@ -4,7 +4,7 @@
  - [ ] setup-read-replicas-in-rds
  - [ ] setup-read-replicas-with-master-onprem
  - [ ] setup-auto-scaling-with-scheduled-scaling
- - [ ] setup-lamda-triggers-from-sqs
+ - [ ] setup-lambda-triggers-from-sqs
  - [ ] setup-docker-containers-on-ec2
  - [ ] setup-vm-import-export-to-ec2
  - [ ] setup-ec2-ftp-server-s3-backend
@@ -14,7 +14,7 @@
  - [ ] setup-connect-multiple-vpcs-ec2-with-ipsec
  - [x] setup-onprem-to-ec2-ipsec
  - [ ] setup-redis-session-manager
- - [ ] Lambda scheduled EC2 Start-Stop-Start
+ - [x] Lambda scheduled EC2 Start-Stop-Start
  - [ ] Lambda backup DB to S3 and push to Vault
  - [ ] Lambda Vault life-cycle cleanup
  - [ ] Lambda photo resize
